@@ -1,0 +1,51 @@
+body {
+  font-family: "Kedebideri", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(205deg, #d3cce3, #e9e4f0);
+}
+
+.title {
+  font-family: "Antic Slab", serif;
+  font-size: 36px;
+  color: #000217;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.timer {
+  display: flex;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.value {
+  display: inline-block;
+  background-color: #04082b;
+  color: #fff;
+  font-size: 60px;
+  padding: 15px;
+  border-radius: 7px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+  min-width: 50px;
+  text-align: center;
+}
+
+.label {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #535353;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
